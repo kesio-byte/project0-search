@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Google Image Search</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation for google search and advanced search -->
+  <div class="top-links">
+    <a href="index.html">Google Search</a>
+    <a href="advanced.html">Advanced Search</a>
+  </div>
+
+  <!-- Centered image search form -->
+<div class="center">
+ <form action="https://www.google.com/search" method="get">
+   <label for="image-search" class="visually-hidden">Search Images</label>
+   <input type="text" id="image-search" name="q" class="search-bar" placeholder="Search Images" aria-label="Search Images">
+   <input type="hidden" name="tbm" value="isch">
+   <br>
+
+<!-- Submit button -->
+   <button type="submit" class="search-btn">Image Search</button>
+ </form>
+</div>
+
+</body>
+
+</html>

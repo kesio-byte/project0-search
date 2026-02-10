@@ -1,0 +1,36 @@
+
+/* The body of the htmls */
+body {
+  font-family: Arial, sans-serif;
+}
+/* Links */
+.top-links {
+  text-align: right;
+  margin: 20px;
+}
+/* Lets Center Everything */
+.center {
+  text-align: center;
+  margin-top: 150px;
+}
+/* Search bar */
+.search-bar {
+  width: 400px;
+  padding: 10px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+}
+/* Searching buttons */
+.search-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background-color: #4285F4;
+  color: white;
+  cursor: pointer;
+}
+/* Hovering effects */
+.search-btn:hover {
+  background-color: #357ae8;
+}

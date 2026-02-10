@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Google Advanced Search</title>
+
+  <!--Bootsrap link-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!--Css link-->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light">
+
+  <!-- Navigation Links for index and images-->
+  <div class="d-flex justify-content-end p-3">
+    <a href="index.html" class="mx-2">Google Search</a>
+    <a href="images.html" class="mx-2">Image Search</a>
+  </div>
+
+  <!-- Centered advanced search form -->
+  <div class="container mt-5">
+    <form action="https://www.google.com/search" method="GET" target="_blank" class="w-75 mx-auto">
+
+      <!--All these words contaniner as_q-->
+      <div class="mb-3">
+        <label class="form-label">All these words:</label>
+        <input type="text" name="as_q" class="form-control">
+      </div>
+      
+      <!--This exact word or phrase contaniner as_epq-->
+      <div class="mb-3">
+        <label class="form-label">This exact word or phrase:</label>
+        <input type="text" name="as_epq" class="form-control">
+      </div>
+
+      <!--Any of these words contaniner as_oq-->
+      <div class="mb-3">
+        <label class="form-label">Any of these words:</label>
+        <input type="text" name="as_oq" class="form-control">
+      </div>
+
+      <!--None of these words contaniner as_eq-->
+      <div class="mb-3">
+        <label class="form-label">None of these words:</label>
+        <input type="text" name="as_eq" class="form-control">
+      </div>
+
+      <!-- Blue Advanced Search button -->
+      <button type="submit" class="btn btn-primary text-white rounded-pill">
+        Advanced Search
+      </button>
+    </form>
+  </div>
+
+</body>
+</html>
+
